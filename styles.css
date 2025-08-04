@@ -1,0 +1,175 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #60519b;
+    color: white;
+}
+
+.container{
+    padding: 2rem;
+    max-width: 960px;
+    margin: auto;
+    background-color: rgba(0, 0, 0, 0.288);
+    height: 100%;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+header h1{
+    font-size: 2rem;
+    color: #a78dfa;
+}
+
+nav a {
+    color: #c4b5fd;
+    margin-left: 1rem;
+    text-decoration: none;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+
+main{
+    text-align: center;
+}
+
+.btn{
+    background-color: #8b5cf6;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover{
+    background-color: #7c3aed;
+}
+
+.dark{
+    background-color: #1e1e2f;
+    color: white;
+}
+
+.form-container{
+    flex: 1;
+    background-color: #2a2a3f;
+    max-width: 400px;
+    margin: 4rem auto;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 29px rgba(0, 0, 0, 0.322);
+}
+
+.form-container h2{
+    margin-bottom: 1.5rem;
+    color: #c4b5fd;
+    
+} 
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"]{
+padding: 0.75rem;
+margin-bottom: 1rem;
+border: none;
+border-radius: 10px;
+background-color: #3c3c4f;
+color: #fff;
+}
+
+
+input[type="text"]::placeholder,
+input[type="email"]::placeholder,
+input[type="password"]::placeholder{
+color: #a3a3c2;
+}
+
+button{
+    background-color: #8b5cf6;
+    color: white;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover{
+    background-color: #7c3aed;
+}
+
+form a{
+    color: #c4b5fd;
+    text-decoration: none;
+    padding-bottom: 0.75rem;
+}
+
+p a{
+    color: #c4b5fd;
+    text-decoration: none;
+}
+
+form a:hover{
+    text-decoration: underline;
+}
+
+p a:hover{
+    text-decoration: underline;
+}
+
+label{
+    padding-bottom: 0.75rem;
+}
+
+.iniciom{
+    position: absolute;
+    left: 2rem;
+    top: 2rem;
+    padding: 1rem;
+    background-color: #60519b;
+    border-radius: 10px;
+}
+
+.iniciom a{
+    font-size: 1rem;
+    color: #a78dfa;
+}
+a{
+    text-decoration: none;
+}
+
+.iniciom:hover{
+    background-color: #a78dfa;
+    transition: 0.3s;
+}
+.iniciom a:hover{
+    color:  #60519b;
+        transition: 0.3s;
+}
+
+.images{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 2rem;
+}
+img{
+    max-width: 200px;
+    margin: 20px;
+    max-height: 200px;
+    box-shadow: 10px 6px 6px 10px black;
+}
+
